@@ -1,7 +1,11 @@
-import ChatBox from "../components/ChatBox"
+import ChatBox from "../components/ChatBox";
 
 function Chat() {
-  return <ChatBox />
+  return (
+    <div>
+      <ChatBox />
+    </div>
+  );
 }
 
-export default Chat
+export default Chat;
