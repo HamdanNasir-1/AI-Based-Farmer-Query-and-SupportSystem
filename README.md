@@ -128,7 +128,7 @@ Crop disease image detection
 Weather forecast integration
 Regional crop recommendation system
 
- *Author*
+ **Author**
 
 Md Hamdan Nasir
 Md Shoaib
